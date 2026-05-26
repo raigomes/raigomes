@@ -12,5 +12,5 @@ Além da especialidade em interfaces, possuo um perfil versátil com atuação p
 
 ### 🛠️ Meu Arsenal Técnico:
 - **Core Frontend:** JavaScript (ES6+), HTML5 Semântico, CSS3 Avançado (Flexbox/Grid).
-- **Ecossistema Moderno:** ReactJS, Next.js, Styled Components, Tailwind CSS.
-- **Backend & Tooling (Atuação Complementar):** Node.js, Java, Python (Jinja), JSP, Git, NPM/Yarn.
+- **Ecossistema Moderno:** ReactJS, Next.js, CSS Modules, CSS Estruturado / Global (Less/Sass/BEM).
+- **Backend & Tooling (Atuação Complementar):** Node.js, Java, Python (Jinja), JSP, Git, NPM/Yarn, Gitlab CI.
